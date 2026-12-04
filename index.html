@@ -179,12 +179,50 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 @media(min-width:760px){.zm img{width:auto}}
 .zmh{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:81;background:rgba(0,0,0,.75);color:#fff;font-size:12px;font-weight:700;padding:8px 14px;border-radius:16px;pointer-events:none;white-space:nowrap}
 .zmx{position:fixed;top:12px;right:12px;z-index:82;width:46px;height:46px;border-radius:23px;border:1px solid rgba(255,255,255,.4);background:rgba(0,0,0,.7);color:#fff;font-size:26px;cursor:pointer}
-.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:90;background:#fff;color:#0b1020;font-weight:800;font-size:14px;padding:10px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.5);display:none}
+.toast{position:fixed;left:50%;bottom:calc(130px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:90;background:#fff;color:#0b1020;font-weight:800;font-size:14px;padding:10px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.5);display:none}
 .toast.on{display:block}
+/* v2 */
+.rail .wrap{flex-wrap:nowrap;padding-top:8px;padding-bottom:8px}
+.chips{flex:1 1 auto}
+.fbtn{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid rgba(232,180,90,.6);background:var(--panel);color:var(--gold);font-weight:800;font-size:13px;cursor:pointer;white-space:nowrap;position:relative}
+.fbtn b{display:inline-block;min-width:18px;height:18px;line-height:18px;border-radius:9px;background:var(--gold);color:#1a1206;font-size:11px;margin-left:5px;text-align:center}
+.fpanel{display:none;border-top:1px solid var(--line)}
+.fpanel.on{display:block}
+.fpanel .wrap{flex-direction:column;align-items:stretch;gap:8px;padding-top:10px;padding-bottom:12px;flex-wrap:nowrap}
+.fpanel .tools,.fpanel .tools2{flex:1 1 auto;margin:0}
+.fpanel .clr{align-self:flex-end}
+.qbig{position:absolute;right:8px;bottom:8px;z-index:2;font-family:Anton,Impact,sans-serif;font-size:30px;line-height:1;color:#fff;background:rgba(6,8,15,.85);border:2px solid var(--gold);border-radius:12px;padding:4px 9px 3px;box-shadow:0 4px 14px rgba(0,0,0,.6);pointer-events:none}
+.tg.ver{background:rgba(31,170,89,.25);color:#7cf0ad}
+.tg.sold{background:#d9314a;color:#fff}
+.card.vd .slab img{filter:grayscale(1) brightness(.55)}
+.card.vd .price{text-decoration:line-through;opacity:.6}
+.lotbtn{display:inline-flex;align-items:center;gap:6px;min-height:40px;margin:-4px 0 14px;padding:0 14px;border-radius:12px;border:1px solid rgba(31,170,89,.6);background:rgba(31,170,89,.12);color:#7cf0ad;font-weight:800;font-size:13px;cursor:pointer}
+.obar .sum s{color:var(--mute);font-size:13px;margin-left:4px}
+.obar .hint{display:block;font-size:12px;color:#7cf0ad;font-weight:700}
+.disc{display:flex;justify-content:space-between;font-size:14px;padding:6px 0;color:#7cf0ad;font-weight:700}
+.deal{display:inline-block;margin:0 auto 18px;font-size:12px;font-weight:800;color:#1a1206;background:var(--gold);border-radius:10px;padding:6px 12px;letter-spacing:.04em}
 </style>
-<meta property="og:title" content="CardsFamily · Álbum Élite NBA">
+<meta name="description" content="251 cartas NBA de Topps y Panini con fotos reales de frente y reverso. Pide por WhatsApp desde Florida.">
+<meta name="theme-color" content="#06080f">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="canonical" href="https://cpexploitsolver.github.io/CardsFamilyNBA/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CardsFamily">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://cpexploitsolver.github.io/CardsFamilyNBA/">
+<meta property="og:title" content="CardsFamily · Álbum NBA">
 <meta property="og:description" content="251 cartas NBA · Topps y Panini · frente y reverso · pide por WhatsApp">
-<meta property="og:image" content="og.jpg">
+<meta property="og:image" content="https://cpexploitsolver.github.io/CardsFamilyNBA/og.jpg">
+<meta property="og:image:secure_url" content="https://cpexploitsolver.github.io/CardsFamilyNBA/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="566">
+<meta property="og:image:alt" content="Álbum de cartas NBA de CardsFamily">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CardsFamily · Álbum NBA">
+<meta name="twitter:description" content="251 cartas NBA · Topps y Panini · pide por WhatsApp">
+<meta name="twitter:image" content="https://cpexploitsolver.github.io/CardsFamilyNBA/og.jpg">
 </head>
 <body>
 <header class="hero">
@@ -202,6 +240,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
       <div><b class="num" id="sRc">0</b><i data-i="rookies">rookies</i></div>
       <div><b class="num" id="sVal">$0</b><i data-i="refval">valor de referencia</i></div>
     </div>
+    <div style="text-align:center;position:relative;z-index:3"><span class="deal" data-i="deal">LLEVA 3 Y AHORRA 15% · 10 O MÁS: 25%</span></div>
     <p class="howto" data-i="howto">Toca una carta para verla en grande y <b>darle la vuelta</b>. Marca las que quieras y envía tu pedido por WhatsApp.</p>
   </div>
 </header>
@@ -209,11 +248,17 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <nav class="rail" aria-label="Filtros">
   <div class="wrap">
     <div class="chips" id="chips"></div>
-    <div class="tools">
-      <input id="q" type="search" placeholder="Buscar jugador o equipo" aria-label="Buscar">
-      <select id="sort" aria-label="Ordenar"></select>
+    <button class="fbtn" id="fbtn" type="button" aria-expanded="false" aria-controls="fpanel"></button>
+  </div>
+  <div class="fpanel" id="fpanel">
+    <div class="wrap">
+      <div class="tools">
+        <input id="q" type="search" placeholder="Buscar jugador o equipo" aria-label="Buscar">
+        <select id="sort" aria-label="Ordenar"></select>
+      </div>
+      <div class="tools2"><select id="brand" aria-label="Marca"></select><select id="team" aria-label="Equipo"></select></div>
+      <button class="link clr" id="fclr" type="button" data-i="clear">Quitar filtros</button>
     </div>
-    <div class="tools2"><select id="brand" aria-label="Marca"></select><select id="team" aria-label="Equipo"></select></div>
   </div>
 </nav>
 
@@ -233,7 +278,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 </div></footer>
 
 <div class="obar" id="obar"><div class="wrap">
-  <div class="sum"><span id="oCnt">0 cartas</span> · <b id="oTot">$0</b><br><button class="link" id="oList" type="button" data-i="viewOrder">Ver pedido</button></div>
+  <div class="sum"><span id="oCnt">0 cartas</span> · <b id="oTot">$0</b><span class="hint" id="oHint"></span><button class="link" id="oList" type="button" data-i="viewOrder">Ver pedido</button></div>
   <a class="wa" id="oWa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span data-i="sendOrder">Enviar pedido</span></a>
 </div></div>
 
@@ -266,32 +311,32 @@ const D=[{"id": "s01_0", "n": "Jabari Smith Jr.", "t": "Rockets", "no": "198", "
 const WAI='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>';
 const LOTP=240;
 const T={
-es:{ttl:'ÁLBUM',sub:'NBA · Topps & Panini · Colección',cards:'cartas',card1:'carta',rookies:'rookies',refval:'valor de referencia',
+es:{ttl:'ÁLBUM',sub:'NBA · Topps & Panini · Colección',cards:'cartas',card1:'carta',rookies:'rookies',refval:'valor sugerido',deal:'LLEVA 3 Y AHORRA 15% · 10 O MÁS: 25%',filters:'Filtros',clear:'Quitar filtros',lotSec:(n,p)=>`+ Pedir toda la sección · ${n} cartas · ${p}`,lotTeam:(n,p)=>`+ Pedir todas · ${n} cartas · ${p}`,added:n=>`${n} cartas añadidas al pedido`,ver:'✓ Verificado',sold:'VENDIDA',subtotal:'Subtotal',discount:p=>`Descuento ${p}%`,total:'Total',hint:n=>`Añade ${n} más y ahorra 15%`,hint2:n=>`Añade ${n} más y ahorra 25%`,
 howto:'Toca una carta para verla en grande y <b>darle la vuelta</b>. Marca las que quieras y envía tu pedido por WhatsApp.',
 shareAlb:'Compartir álbum',search:'Buscar jugador o equipo',pd:'Mayor precio',pa:'Menor precio',az:'Nombre A–Z',brandAll:'Todas las marcas',teamAll:'Todos los equipos',
 all:'Todas',joyas:'Joyas',rc:'Rookies',ci:'Chrome Inserts',cp:'Refractors',cr:'Chrome Rookies',cv:'Chrome Estrellas',gn:'Generation Now',nl:'No Limit',dr:'Drivers',rk:'Rookies base',sv:'Estrellas base',tc:'Team Cards',pn:'Panini',rel:'Reliquias',base:'Base Foil',
 gJ:['LAS JOYAS','Las piezas fuertes'],gR:['REFRACTORS','Wave · Purple · Red White & Blue · Inserts Refractor'],gCI:['CHROME INSERTS','Topps Chrome · Moment in Time, Clutch Gene, Stars'],gCR:['CHROME ROOKIES','Clase 2025 · Topps Chrome'],gCV:['CHROME ESTRELLAS','Estrellas y leyendas · Chrome'],gGN:['GENERATION NOW','Rookies 2026-27 · insert'],gNL:['NO LIMIT','Rookies 2026-27 · insert'],gDR:['DRIVERS','Estrellas de la liga · insert'],gRK:['ROOKIES BASE','Clase 2026 · base'],gSV:['ESTRELLAS BASE','Luka · Wemby · Jokić · Curry · Durant'],gTC:['TEAM CARDS','Momentos de la temporada'],gPN:['PANINI','Mosaic · Prizm · Donruss · Hoops · Chronicles'],gREL:['RELIQUIAS','Tela de jersey usado en juego'],gB:['BASE FOIL','Veteranos y leyendas'],
 empty:'No hay cartas con ese nombre. Prueba otro jugador.',res1:'resultado',resN:'resultados',
-lotKick:'Oferta del álbum completo',lotA:'Quiero el álbum completo',lotT:(n,t,s)=>`Las ${n} cartas juntas. Sueltas suman ${t}: ahorras ${s}.`,lotMsg:(n,p)=>`Hola CardsFamily, quiero el Álbum Élite completo (${n} cartas) por ${p}`,
-orders:'Pedidos:',f2:'Envío desde Florida o entrega en persona en Mount Dora. Descuento comprando varias cartas.',f3:'Precios de referencia en USD según ventas recientes en eBay y guías de precios. Las cartas 2026-27 Topps y 2025-26 Topps Chrome Update son recientes y su precio es estimado. Fotos reales de cada carta, frente y reverso.',
+lotKick:'Oferta del álbum completo',lotA:'Quiero el álbum completo',lotT:(n,t,s)=>`Las ${n} cartas juntas. Sueltas suman ${t}: ahorras ${s}.`,lotMsg:(n,p)=>`Hola CardsFamily, quiero el álbum NBA completo (${n} cartas) por ${p}`,
+orders:'Pedidos:',f2:'Envío desde Florida o entrega en persona en Mount Dora. Descuento automático: 3 cartas o más −15%, 10 o más −25%.',f3:'Precios sugeridos en USD. Las cartas con ✓ Verificado tienen precio de ventas reales recientes; el resto es estimado porque son lanzamientos recientes con pocas ventas. Fotos reales de cada carta, frente y reverso.',
 viewOrder:'Ver pedido',sendOrder:'Enviar pedido',add:'+ Pedir',front:'Frente',back:'Reverso',backSoon:'Reverso pronto',
-lCard:'Carta',lTeam:'Equipo',lCond:'Estado',ungraded:'Sin gradear',lAvail:'Disponibles',avail:n=>n+' disponibles',estP:'precio estimado (lanzamiento reciente)',refP:'precio de referencia',
+lCard:'Carta',lTeam:'Equipo',lCond:'Estado',ungraded:'Sin gradear',lAvail:'Disponibles',avail:n=>n+' disponibles',estP:'precio estimado (lanzamiento reciente)',refP:'✓ precio verificado en ventas reales',
 inOrder:'✓ En tu pedido',addOrder:'+ Añadir al pedido',only:'Pedir solo esta',shareCard:'Compartir carta',
 yourOrder:'TU PEDIDO',noCards:'Aún no has elegido cartas.',keep:'Seguir viendo',
-ordMsg:'Hola CardsFamily, quiero estas cartas del Álbum Élite:',oneMsg:'Hola CardsFamily, me interesa: ',copied:'Enlace copiado',zh:'Toca para cerrar · desliza para mover',shareTxt:'Mira esta carta en el álbum de CardsFamily'},
-en:{ttl:'ALBUM',sub:'NBA · Topps & Panini · Collection',cards:'cards',card1:'card',rookies:'rookies',refval:'reference value',
+ordMsg:'Hola CardsFamily, quiero estas cartas del álbum NBA:',oneMsg:'Hola CardsFamily, me interesa: ',copied:'Enlace copiado',zh:'Toca para cerrar · desliza para mover',shareTxt:'Mira esta carta en el álbum de CardsFamily'},
+en:{ttl:'ALBUM',sub:'NBA · Topps & Panini · Collection',cards:'cards',card1:'card',rookies:'rookies',refval:'suggested value',deal:'BUY 3, SAVE 15% · 10 OR MORE: 25%',filters:'Filters',clear:'Clear filters',lotSec:(n,p)=>`+ Order the whole section · ${n} cards · ${p}`,lotTeam:(n,p)=>`+ Order them all · ${n} cards · ${p}`,added:n=>`${n} cards added to your order`,ver:'✓ Verified',sold:'SOLD',subtotal:'Subtotal',discount:p=>`${p}% discount`,total:'Total',hint:n=>`Add ${n} more and save 15%`,hint2:n=>`Add ${n} more and save 25%`,
 howto:'Tap a card to see it up close and <b>flip it over</b>. Pick the ones you want and send your order on WhatsApp.',
 shareAlb:'Share album',search:'Search player or team',pd:'Highest price',pa:'Lowest price',az:'Name A–Z',brandAll:'All brands',teamAll:'All teams',
 all:'All',joyas:'Gems',rc:'Rookies',ci:'Chrome Inserts',cp:'Refractors',cr:'Chrome Rookies',cv:'Chrome Stars',gn:'Generation Now',nl:'No Limit',dr:'Drivers',rk:'Base Rookies',sv:'Base Stars',tc:'Team Cards',pn:'Panini',rel:'Relics',base:'Base Foil',
 gJ:['THE GEMS','The heavy hitters'],gR:['REFRACTORS','Wave · Purple · Red White & Blue · Refractor inserts'],gCI:['CHROME INSERTS','Topps Chrome · Moment in Time, Clutch Gene, Stars'],gCR:['CHROME ROOKIES','Class of 2025 · Topps Chrome'],gCV:['CHROME STARS','Stars and legends · Chrome'],gGN:['GENERATION NOW','2026-27 rookies · insert'],gNL:['NO LIMIT','2026-27 rookies · insert'],gDR:['DRIVERS','League stars · insert'],gRK:['BASE ROOKIES','Class of 2026 · base'],gSV:['BASE STARS','Luka · Wemby · Jokić · Curry · Durant'],gTC:['TEAM CARDS','Moments of the season'],gPN:['PANINI','Mosaic · Prizm · Donruss · Hoops · Chronicles'],gREL:['RELICS','Game-worn jersey swatch'],gB:['BASE FOIL','Veterans and legends'],
 empty:'No cards match that name. Try another player.',res1:'result',resN:'results',
-lotKick:'Full album offer',lotA:'I want the full album',lotT:(n,t,s)=>`All ${n} cards together. Bought one by one they add up to ${t}: you save ${s}.`,lotMsg:(n,p)=>`Hi CardsFamily, I want the full Elite Album (${n} cards) for ${p}`,
-orders:'Orders:',f2:'Shipping from Florida or local pickup in Mount Dora. Discount when buying several cards.',f3:'Reference prices in USD based on recent eBay sales and price guides. 2026-27 Topps and 2025-26 Topps Chrome Update cards are new releases, so their prices are estimates. Real photos of every card, front and back.',
+lotKick:'Full album offer',lotA:'I want the full album',lotT:(n,t,s)=>`All ${n} cards together. Bought one by one they add up to ${t}: you save ${s}.`,lotMsg:(n,p)=>`Hi CardsFamily, I want the full NBA album (${n} cards) for ${p}`,
+orders:'Orders:',f2:'Shipping from Florida or local pickup in Mount Dora. Automatic discount: 3+ cards −15%, 10+ cards −25%.',f3:'Suggested prices in USD. Cards marked ✓ Verified are priced from recent real sales; the rest are estimates because they are new releases with few sales. Real photos of every card, front and back.',
 viewOrder:'View order',sendOrder:'Send order',add:'+ Add',front:'Front',back:'Back',backSoon:'Back coming soon',
-lCard:'Card',lTeam:'Team',lCond:'Condition',ungraded:'Ungraded',lAvail:'Available',avail:n=>n+' available',estP:'estimated price (new release)',refP:'reference price',
+lCard:'Card',lTeam:'Team',lCond:'Condition',ungraded:'Ungraded',lAvail:'Available',avail:n=>n+' available',estP:'estimated price (new release)',refP:'✓ price verified from real sales',
 inOrder:'✓ In your order',addOrder:'+ Add to order',only:'Order just this one',shareCard:'Share card',
 yourOrder:'YOUR ORDER',noCards:'No cards selected yet.',keep:'Keep browsing',
-ordMsg:'Hi CardsFamily, I want these cards from the Elite Album:',oneMsg:'Hi CardsFamily, I am interested in: ',copied:'Link copied',zh:'Tap to close · drag to move',shareTxt:'Check out this card in the CardsFamily album'}};
+ordMsg:'Hi CardsFamily, I want these cards from the NBA album:',oneMsg:'Hi CardsFamily, I am interested in: ',copied:'Link copied',zh:'Tap to close · drag to move',shareTxt:'Check out this card in the CardsFamily album'}};
 const KEYS=['all','joyas','rc','ci','cp','cr','cv','gn','nl','dr','rk','sv','tc','pn','rel','base'];
 const ls={get:(k,d)=>{try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch{return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 const qs=new URLSearchParams(location.search);
@@ -299,6 +344,7 @@ let lang=qs.get('lang')||ls.get('cf-lang',(navigator.language||'es').toLowerCase
 const tr=k=>T[lang][k];
 let cat='all',q='',sort='pd',brand='',team='',list=[],cur=-1,side='f';
 const cart=new Map();
+let totals={sub:0,d:0,off:0,tot:0};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const money=v=>'$'+(v%1?v.toFixed(2):v);
@@ -307,15 +353,19 @@ const lab=c=>`${c.n} ${c.set} ${no(c)} ${c.v}${c.rc?' RC':''}`;
 const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
 const maker=c=>/Panini/.test(c.set)?'Panini':'Topps';
 const BASEURL=location.origin+location.pathname;
-const top=[...D].sort((a,b)=>b.p-a.p).slice(0,8).map(c=>c.id);
+const top=D.filter(c=>!c.vd).sort((a,b)=>b.p-a.p).slice(0,8).map(c=>c.id);
 const isRef=c=>/Refractor|Red White/.test(c.v)||c.k==='Refractor'||c.k==='RWB';
 const match=(c,k)=>k==='all'||(k==='joyas'&&top.includes(c.id))||(k==='rc'&&c.rc)||(k==='cp'&&isRef(c))||(k!=='cp'&&c.cat===k);
 const scope=c=>(!brand||maker(c)===brand)&&(!team||c.t===team);
-const tags=c=>[c.rc?'<span class="tg rc">RC</span>':'',isRef(c)?'<span class="tg foil">Refractor</span>':'',(c.k==='RWB'||/Red White/.test(c.v))?'<span class="tg rwb">Red·White·Blue</span>':'',c.q>1?`<span class="tg qty">${tr('avail')(c.q)}</span>`:''].join('');
-const total=D.reduce((a,c)=>a+c.p*c.q,0),units=D.reduce((a,c)=>a+c.q,0);
-for(const [id,n] of Object.entries(ls.get('cf-cart',{}))){const c=D.find(x=>x.id===id);const m=Math.max(0,Math.min(c?c.q:0,Math.floor(+n)||0));if(m)cart.set(id,m)}
+const tags=c=>[c.vd?`<span class="tg sold">${tr('sold')}</span>`:'',c.est?'':`<span class="tg ver">${tr('ver')}</span>`,c.rc?'<span class="tg rc">RC</span>':'',isRef(c)?'<span class="tg foil">Refractor</span>':'',(c.k==='RWB'||/Red White/.test(c.v))?'<span class="tg rwb">Red·White·Blue</span>':'',c.q>1&&!c.vd?`<span class="tg qty">${tr('avail')(c.q)}</span>`:''].join('');
+const av=c=>!c.vd;
+const pct=n=>n>=10?25:n>=3?15:0;
+const qsum=l=>l.reduce((a,c)=>a+c.q,0);
+const lots=[];
+const total=D.filter(av).reduce((a,c)=>a+c.p*c.q,0),units=D.filter(av).reduce((a,c)=>a+c.q,0);
+for(const [id,n] of Object.entries(ls.get('cf-cart',{}))){const c=D.find(x=>x.id===id);const m=Math.max(0,Math.min(c&&av(c)?c.q:0,Math.floor(+n)||0));if(m)cart.set(id,m)}
 $('#sCards').textContent=units;
-$('#sRc').textContent=D.reduce((a,c)=>a+(c.rc?c.q:0),0);
+$('#sRc').textContent=D.filter(av).reduce((a,c)=>a+(c.rc?c.q:0),0);
 $('#sVal').textContent=money(total);
 $('#lotP').textContent=money(LOTP);
 
@@ -336,48 +386,55 @@ function applyLang(){
   selects();render();bar();if(cur>=0)show();
 }
 function chips(){
-  $('#chips').innerHTML=KEYS.map(k=>[k,D.filter(c=>scope(c)&&match(c,k)).length]).filter(([k,n])=>n||k==='all').map(([k,n])=>`<button class="chip" type="button" data-cat="${k}" aria-pressed="${k===cat}">${tr(k)}<small>${n}</small></button>`).join('');
+  $('#chips').innerHTML=KEYS.map(k=>[k,qsum(D.filter(c=>scope(c)&&match(c,k)))]).filter(([k,n])=>n||k==='all').map(([k,n])=>`<button class="chip" type="button" data-cat="${k}" aria-pressed="${k===cat}">${tr(k)}<small>${n}</small></button>`).join('');
 }
 function tile(c){
   const s=cart.get(c.id)||0;
-  return `<article class="card${s?' sel':''}" data-open="${c.id}">
-  <div class="slab${c.ls?' ls':''}"><img src="thumb/${c.id}.jpg" alt="${esc(c.n)} ${esc(no(c))}" loading="lazy" decoding="async"></div>
+  return `<article class="card${s?' sel':''}${c.vd?' vd':''}" data-open="${c.id}">
+  <div class="slab${c.ls?' ls':''}"><img src="thumb/${c.id}.jpg" alt="${esc(c.n)} ${esc(no(c))}" loading="lazy" decoding="async">${c.q>1&&!c.vd?`<span class="qbig">×${c.q}</span>`:''}</div>
   <div class="nm">${esc(c.n)}</div>
   <div class="meta">${esc(c.v)} · ${esc(no(c))} · ${esc(c.t)}</div>
   <div class="tags">${tags(c)}</div>
-  <div class="row"><span class="price">${money(c.p)}</span><button class="add${s?' on':''}" type="button" data-add="${c.id}" aria-pressed="${!!s}">${s?'✓ '+(c.q>1?s:''):tr('add')}</button></div></article>`;
+  <div class="row"><span class="price">${money(c.p)}</span>${c.vd?'':`<button class="add${s?' on':''}" type="button" data-add="${c.id}" aria-pressed="${!!s}">${s?'✓ '+(c.q>1?s:''):tr('add')}</button>`}</div></article>`;
 }
 function render(){
-  chips();
+  chips();fbtn();
   const qq=q.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
   const nq=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
   list=D.filter(c=>scope(c)&&match(c,cat)&&(!qq||nq(c.n+' '+c.t+' '+c.v+' '+c.no+' '+c.set).includes(qq)));
   list.sort((a,b)=>sort==='pd'?b.p-a.p||a.n.localeCompare(b.n):sort==='pa'?a.p-b.p||a.n.localeCompare(b.n):a.n.localeCompare(b.n));
   if(!list.length){$('#main').innerHTML=`<section class="sec"><div class="empty">${tr('empty')}</div></section>`;return}
   let html='';
-  if(cat==='all'&&!qq&&sort==='pd'){
-    const nt=c=>!top.includes(c.id);
-    const groups=[['gJ',c=>top.includes(c.id)],['gR',c=>isRef(c)&&nt(c)],['gCI',c=>c.cat==='ci'&&!isRef(c)&&nt(c)],['gCR',c=>c.cat==='cr'&&nt(c)],['gCV',c=>c.cat==='cv'&&nt(c)],['gGN',c=>c.cat==='gn'&&nt(c)],['gNL',c=>c.cat==='nl'&&nt(c)],['gDR',c=>c.cat==='dr'&&nt(c)],['gRK',c=>c.cat==='rk'&&nt(c)],['gSV',c=>c.cat==='sv'&&nt(c)],['gTC',c=>c.cat==='tc'&&nt(c)],['gPN',c=>c.cat==='pn'&&nt(c)],['gREL',c=>c.cat==='rel'&&nt(c)],['gB',c=>c.cat==='base'&&nt(c)]];
+  if(cat==='all'&&!qq&&sort==='pd'&&!team){
+    const groups=[['gJ',c=>top.includes(c.id)],['gR',c=>isRef(c)],['gCI',c=>c.cat==='ci'&&!isRef(c)],['gCR',c=>c.cat==='cr'&&!isRef(c)],['gCV',c=>c.cat==='cv'&&!isRef(c)],['gGN',c=>c.cat==='gn'],['gNL',c=>c.cat==='nl'],['gDR',c=>c.cat==='dr'],['gRK',c=>c.cat==='rk'],['gSV',c=>c.cat==='sv'],['gTC',c=>c.cat==='tc'],['gPN',c=>c.cat==='pn'],['gREL',c=>c.cat==='rel'],['gB',c=>c.cat==='base']];
+    lots.length=0;
     const ord=[];
-    for(const [g,f] of groups){const l=list.filter(f);if(!l.length)continue;ord.push(...l);const [t,k]=tr(g);html+=`<section class="sec"><div class="kick">${k}</div><h2>${t}</h2><div class="bar"></div><div class="grid">${l.map(tile).join('')}</div></section>`}
-    list=ord;
+    for(const [g,f] of groups){const l=list.filter(f);if(!l.length)continue;ord.push(...l);const [t,k]=tr(g);html+=`<section class="sec"><div class="kick">${k} · ${qsum(l)} ${qsum(l)>1?tr('cards'):tr('card1')}</div><h2>${t}</h2><div class="bar"></div>${g==='gJ'?'':lotBtn(l,'lotSec')}<div class="grid">${l.map(tile).join('')}</div></section>`}
+    list=[...new Set(ord)];
   } else {
-    const ttl=cat==='all'?(team||brand||tr('all')):tr(cat);
-    html=`<section class="sec"><div class="kick">${list.length} ${list.length>1?tr('resN'):tr('res1')}</div><h2>${esc(ttl.toUpperCase())}</h2><div class="bar"></div><div class="grid">${list.map(tile).join('')}</div></section>`;
+    const ttl=cat==='all'?(team||brand||tr('all')):tr(cat);lots.length=0;const nn=qsum(list);
+    html=`<section class="sec"><div class="kick">${nn} ${nn>1?tr('cards'):tr('card1')}</div><h2>${esc(ttl.toUpperCase())}</h2><div class="bar"></div>${cat!=='all'||team||brand?lotBtn(list,team?'lotTeam':'lotSec'):''}<div class="grid">${list.map(tile).join('')}</div></section>`;
   }
   $('#main').innerHTML=html;
 }
+function lotBtn(l,key){const a=l.filter(av);const n=qsum(a);if(n<2)return'';lots.push(a.map(c=>c.id));return `<button class="lotbtn" type="button" data-lot="${lots.length-1}">${tr(key)(n,money(a.reduce((x,c)=>x+c.p*c.q,0)))}</button>`}
+function nf(){return (q.trim()?1:0)+(brand?1:0)+(team?1:0)+(sort!=='pd'?1:0)}
+function fbtn(){const n=nf();$('#fbtn').innerHTML=tr('filters')+(n?`<b>${n}</b>`:'');}
+function showF(on){$('#fpanel').classList.toggle('on',on);$('#fbtn').setAttribute('aria-expanded',on)}
+function openF(on){if(on){if(history.state?.m!=='f')history.pushState({m:'f'},'');showF(true)}else history.state?.m==='f'?history.back():showF(false)}
 function items(){return [...cart].map(([id,n])=>({c:D.find(x=>x.id===id),n})).filter(i=>i.c)}
 function bar(){
   const it=items();
-  const cnt=it.reduce((a,i)=>a+i.n,0), tot=it.reduce((a,i)=>a+i.c.p*i.n,0);
+  const cnt=it.reduce((a,i)=>a+i.n,0), sub=it.reduce((a,i)=>a+i.c.p*i.n,0), d=pct(cnt), off=Math.round(sub*d)/100, tot=Math.round((sub-off)*100)/100;
   $('#obar').classList.toggle('on',cnt>0);
   $('#oCnt').textContent=cnt+' '+(cnt===1?tr('card1'):tr('cards'));
-  $('#oTot').textContent=money(tot);
-  $('#oWa').href=wa(tr('ordMsg')+'\n'+it.map(i=>`• ${i.n>1?i.n+'x ':''}${lab(i.c)} – ${money(i.c.p*i.n)}`).join('\n')+`\nTotal: ${money(tot)}`);
+  $('#oTot').innerHTML=money(tot)+(d?`<s>${money(sub)}</s>`:'');
+  $('#oHint').textContent=cnt&&cnt<3?tr('hint')(3-cnt):cnt>=3&&cnt<10&&10-cnt<=3?tr('hint2')(10-cnt):d?tr('discount')(d):'';
+  $('#oWa').href=wa(tr('ordMsg')+'\n'+it.map(i=>`• ${i.n>1?i.n+'x ':''}${lab(i.c)} – ${money(i.c.p*i.n)}`).join('\n')+(d?`\n${tr('subtotal')}: ${money(sub)}\n${tr('discount')(d)}: -${money(off)}`:'')+`\n${tr('total')}: ${money(tot)}`);
+  totals={sub,d,off,tot};
   if($('#sheet').classList.contains('on'))sheet();
 }
-function setQty(id,n){const c=D.find(x=>x.id===id);n=Math.max(0,Math.min(c.q,n));n?cart.set(id,n):cart.delete(id);ls.set('cf-cart',Object.fromEntries(cart));render();bar();if(cur>=0)info()}
+function setQty(id,n){const c=D.find(x=>x.id===id);if(!c||c.vd)return;n=Math.max(0,Math.min(c.q,n));n?cart.set(id,n):cart.delete(id);ls.set('cf-cart',Object.fromEntries(cart));render();bar();if(cur>=0)info()}
 
 function open(id){
   if(history.state?.m!=='v')history.pushState({m:'v'},'');
@@ -400,10 +457,10 @@ function show(){
 function info(){
   const c=list[cur];const s=cart.get(c.id)||0;
   $('#vinfo').innerHTML=`<div class="kick">${esc(c.set)}</div><h2>${esc(c.n)}</h2><div class="tags">${tags(c)}</div>
-  <dl><dt>${tr('lCard')}</dt><dd>${esc(c.v)} · ${esc(no(c))}</dd><dt>${tr('lTeam')}</dt><dd>${esc(c.t)}</dd><dt>${tr('lCond')}</dt><dd>${tr('ungraded')}</dd><dt>${tr('lAvail')}</dt><dd>${c.q}</dd></dl>
+  <dl><dt>${tr('lCard')}</dt><dd>${esc(c.v)} · ${esc(no(c))}</dd><dt>${tr('lTeam')}</dt><dd>${esc(c.t)}</dd><dt>${tr('lCond')}</dt><dd>${tr('ungraded')}</dd><dt>${tr('lAvail')}</dt><dd>${c.vd?0:c.q}</dd></dl>
   <div class="vprice"><span class="big-price">${money(c.p)}</span><span class="est">${c.est?tr('estP'):tr('refP')}</span></div>
-  <div class="vact">${c.q>1?`<div class="step"><button type="button" data-step="-1" aria-label="−">−</button><span>${s}</span><button type="button" data-step="1" aria-label="+">+</button></div>`:`<button class="add${s?' on':''}" type="button" data-add="${c.id}">${s?tr('inOrder'):tr('addOrder')}</button>`}
-  <a class="wa" href="${wa(tr('oneMsg')+lab(c)+' – '+money(c.p))}" target="_blank" rel="noopener">${WAI}${tr('only')}</a>
+  <div class="vact">${c.vd?`<span class="tg sold" style="font-size:14px;padding:8px 14px">${tr('sold')}</span>`:c.q>1?`<div class="step"><button type="button" data-step="-1" aria-label="−">−</button><span>${s}</span><button type="button" data-step="1" aria-label="+">+</button></div>`:`<button class="add${s?' on':''}" type="button" data-add="${c.id}">${s?tr('inOrder'):tr('addOrder')}</button>`}
+  ${c.vd?'':`<a class="wa" href="${wa(tr('oneMsg')+lab(c)+' – '+money(c.p))}" target="_blank" rel="noopener">${WAI}${tr('only')}</a>`}
   <button class="share" type="button" id="shareCard">⤴ ${tr('shareCard')}</button></div>`;
 }
 function hideView(){$('#view').classList.remove('on');document.body.style.overflow='';cur=-1}
@@ -412,7 +469,7 @@ function go(d){if(cur<0)return;cur=(cur+d+list.length)%list.length;side='f';show
 function flip(s){if(cur>=0&&!list[cur].b){side='f';return}side=s||(side==='f'?'b':'f');show()}
 function sheet(){
   const it=items();
-  $('#sheet').innerHTML=`<h3>${tr('yourOrder')}</h3>${it.length?it.map(i=>`<div class="li"><img src="thumb/${i.c.id}.jpg" alt=""><div class="t"><b>${i.n>1?i.n+'× ':''}${esc(i.c.n)}</b>${esc(i.c.v)} · ${esc(no(i.c))}</div><span class="pr">${money(i.c.p*i.n)}</span><button type="button" data-rm="${i.c.id}" aria-label="×">×</button></div>`).join(''):`<p class="est">${tr('noCards')}</p>`}
+  $('#sheet').innerHTML=`<h3>${tr('yourOrder')}</h3>${it.length?it.map(i=>`<div class="li"><img src="thumb/${i.c.id}.jpg" alt=""><div class="t"><b>${i.n>1?i.n+'× ':''}${esc(i.c.n)}</b>${esc(i.c.v)} · ${esc(no(i.c))}</div><span class="pr">${money(i.c.p*i.n)}</span><button type="button" data-rm="${i.c.id}" aria-label="×">×</button></div>`).join(''):`<p class="est">${tr('noCards')}</p>`}${it.length&&totals.d?`<div class="disc"><span>${tr('discount')(totals.d)}</span><span>−${money(totals.off)}</span></div>`:''}${it.length?`<div class="disc" style="color:var(--ink);font-size:16px"><span>${tr('total')}</span><span>${money(totals.tot)}</span></div>`:''}
   <div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px"><button class="link" type="button" data-closesheet>${tr('keep')}</button><a class="wa" href="${$('#oWa').href}" target="_blank" rel="noopener">${WAI}${tr('sendOrder')}</a></div>`;
 }
 function showSheet(on){$('#sheet').classList.toggle('on',on);$('#shade').classList.toggle('on',on);if(on)sheet()}
@@ -430,13 +487,14 @@ async function share(id){
   try{if(navigator.share){await navigator.share({title,text:c?tr('shareTxt'):title,url:u});return}await navigator.clipboard.writeText(u);toast(tr('copied'))}
   catch(e){if(e&&e.name==='AbortError')return;try{await navigator.clipboard.writeText(u);toast(tr('copied'))}catch{prompt('Link',u)}}
 }
-addEventListener('popstate',e=>{const s=e.state||{};if($('#zm').classList.contains('on')&&s.m!=='z')zoomHide();if(cur>=0&&s.m!=='v'&&s.m!=='z')hideView();if($('#sheet').classList.contains('on')&&s.m!=='s')showSheet(false);const k=s.m==='c'?s.k:(s.m?cat:'all');if(!['v','s','z'].includes(s.m)&&k!==cat){cat=k;render()}});
+addEventListener('popstate',e=>{const s=e.state||{};if($('#fpanel').classList.contains('on')&&s.m!=='f')showF(false);if($('#zm').classList.contains('on')&&s.m!=='z')zoomHide();if(cur>=0&&s.m!=='v'&&s.m!=='z')hideView();if($('#sheet').classList.contains('on')&&s.m!=='s')showSheet(false);const k=s.m==='c'?s.k:(s.m?cat:'all');if(!['v','s','z','f'].includes(s.m)&&k!==cat){cat=k;render()}});
 
 document.addEventListener('click',e=>{
   const t=e.target;
   if(t.closest('#shareCard')){share(list[cur]?.id);return}
   const a=t.closest('[data-add]');if(a){e.stopPropagation();const id=a.dataset.add;setQty(id,cart.get(id)?0:1);return}
   const st=t.closest('[data-step]');if(st){const c=list[cur];setQty(c.id,(cart.get(c.id)||0)+(+st.dataset.step));return}
+  const lb=t.closest('[data-lot]');if(lb){const ids=lots[+lb.dataset.lot]||[];let n=0;for(const id of ids){const c=D.find(x=>x.id===id);n+=c.q-(cart.get(id)||0);cart.set(id,c.q)}ls.set('cf-cart',Object.fromEntries(cart));render();bar();toast(tr('added')(n));return}
   const rm=t.closest('[data-rm]');if(rm){setQty(rm.dataset.rm,0);return}
   if(t.closest('[data-closesheet]')||t.id==='shade'){openSheet(false);return}
   const ch=t.closest('[data-cat]');if(ch){setCat(ch.dataset.cat);$('#main').scrollIntoView({behavior:'smooth'});return}
@@ -447,10 +505,13 @@ $('#sF').addEventListener('click',()=>flip('f'));$('#sB').addEventListener('clic
 $('#zm').addEventListener('click',zoomOff);$('#zmx').addEventListener('click',zoomOff);
 $('#vx').addEventListener('click',close);$('#vp').addEventListener('click',()=>go(-1));$('#vn').addEventListener('click',()=>go(1));
 $('#oList').addEventListener('click',()=>openSheet(true));
-$('#q').addEventListener('input',e=>{q=e.target.value;render()});
-$('#sort').addEventListener('change',e=>{sort=e.target.value;render()});
-$('#brand').addEventListener('change',e=>{brand=e.target.value;selects();render()});
-$('#team').addEventListener('change',e=>{team=e.target.value;render()});
+$('#fbtn').addEventListener('click',()=>openF(!$('#fpanel').classList.contains('on')));
+$('#fclr').addEventListener('click',()=>{q='';brand='';team='';sort='pd';$('#q').value='';selects();render();toTop()});
+const toTop=()=>{const y=$('#main').getBoundingClientRect().top+scrollY-$('.rail').offsetHeight-6;if(Math.abs(scrollY-y)>4)scrollTo({top:y})};
+$('#q').addEventListener('input',e=>{q=e.target.value;render();if($('#main').getBoundingClientRect().top<0||$('#main').getBoundingClientRect().top>innerHeight)toTop()});
+$('#sort').addEventListener('change',e=>{sort=e.target.value;render();toTop()});
+$('#brand').addEventListener('change',e=>{brand=e.target.value;selects();render();toTop()});
+$('#team').addEventListener('change',e=>{team=e.target.value;render();toTop()});
 $('#lang').addEventListener('click',()=>{lang=lang==='es'?'en':'es';ls.set('cf-lang',lang);applyLang()});
 $('#shareAlb').addEventListener('click',()=>share());
 document.addEventListener('keydown',e=>{if($('#zm').classList.contains('on')){if(e.key==='Escape')zoomOff();return}if(cur<0)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);if(e.key===' '){e.preventDefault();flip()}});
