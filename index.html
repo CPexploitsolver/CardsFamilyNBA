@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta property="og:title" content="CardsFamily · Álbum Élite NBA"><meta property="og:description" content="162 cartas NBA · Topps Chrome y 2026-27 Topps · frente y reverso · pide por WhatsApp"><meta property="og:image" content="og.jpg">
 <title>CardsFamily · Álbum Élite NBA</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -32,7 +31,13 @@ a{color:inherit}
  background:linear-gradient(180deg,rgba(6,8,15,.85),rgba(6,8,15,0) 45%),repeating-linear-gradient(90deg,#b77a3f 0 44px,#c98a4b 44px 45px,#d4995a 45px 89px,#bb7f45 89px 90px)}
 .floor svg{position:absolute;inset:0;width:100%;height:100%}
 .htop{text-align:center}
-.brand{font-size:12px;font-weight:800;letter-spacing:.22em;color:var(--gold)}
+.logo{position:relative;width:min(94vw,560px);margin:4px auto 0;border-radius:22px;padding:2px;background:linear-gradient(135deg,#ffe8a3,#c9932e 30%,#fff3c9 50%,#b07a1f 70%,#ffe08a);box-shadow:0 0 0 1px rgba(255,215,130,.35),0 0 46px rgba(255,190,80,.38),0 26px 60px rgba(0,0,0,.75);animation:glow 4s ease-in-out infinite}
+.logo img{display:block;width:100%;height:auto;border-radius:20px}
+.logo::after{content:"";position:absolute;inset:2px;border-radius:20px;background:linear-gradient(115deg,transparent 38%,rgba(255,255,255,.28) 48%,transparent 58%);background-size:250% 100%;animation:shine 5.5s ease-in-out infinite;pointer-events:none}
+@keyframes shine{0%,55%{background-position:130% 0}100%{background-position:-130% 0}}
+@keyframes glow{50%{box-shadow:0 0 0 1px rgba(255,215,130,.5),0 0 70px rgba(255,190,80,.55),0 26px 60px rgba(0,0,0,.75)}}
+@media(prefers-reduced-motion:reduce){.logo,.logo::after{animation:none}}
+h1.ttl{font-size:clamp(58px,15vw,112px);line-height:1.2;padding-top:.08em;letter-spacing:.14em;margin:18px 0 6px;padding-left:.14em;background:linear-gradient(180deg,#fff8dc 0%,#ffd76a 38%,#c8891f 62%,#ffe9a6 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 #5a3a08) drop-shadow(0 14px 28px rgba(0,0,0,.7)) drop-shadow(0 0 22px rgba(255,190,80,.35))}
 h1{font-size:clamp(64px,13vw,120px);line-height:.88;margin:10px 0 4px;text-shadow:0 10px 40px rgba(0,0,0,.6)}
 h1 span{background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
 .sub{color:#cdd4e0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
@@ -158,6 +163,9 @@ footer b{color:var(--ink)}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #59bbff;outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<meta property="og:title" content="CardsFamily · Álbum Élite NBA">
+<meta property="og:description" content="162 cartas NBA · Topps Chrome y 2026-27 Topps · frente y reverso · pide por WhatsApp">
+<meta property="og:image" content="og.jpg">
 </head>
 <body>
 <header class="hero">
