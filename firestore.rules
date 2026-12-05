@@ -1,0 +1,31 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function admin() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email == 'familycards83@gmail.com';
+    }
+    function holdOver() {
+      return resource.data.t + duration.value(30, 'm') < request.time;
+    }
+    function reserving() {
+      return request.auth != null
+        && request.resource.data.keys().hasOnly(['s', 'by', 't'])
+        && request.resource.data.s == 'r'
+        && request.resource.data.by == request.auth.uid
+        && request.resource.data.t == request.time;
+    }
+    match /u/{unit} {
+      allow read: if true;
+      allow write: if admin();
+      allow create: if reserving();
+      allow update: if reserving()
+        && (resource.data.s == 'a' || (resource.data.s == 'r' && holdOver()));
+      allow update: if request.auth != null
+        && resource.data.s == 'r' && resource.data.by == request.auth.uid
+        && request.resource.data.keys().hasOnly(['s'])
+        && request.resource.data.s == 'a';
+    }
+  }
+}

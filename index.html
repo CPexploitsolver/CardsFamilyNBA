@@ -313,7 +313,7 @@ const D=[{"id":"s01_0","n":"Jabari Smith Jr.","t":"Rockets","no":"198","v":"Base
 const WAI='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>';
 const LOTP=()=>Math.round(D.filter(c=>!c.vd).reduce((a,c)=>a+c.p*c.q,0));
 const T={
-es:{ttl:'ÁLBUM',sub:'NBA · Topps & Panini · Colección',cards:'cartas',card1:'carta',rookies:'rookies',refval:'valor sugerido',filters:'Filtros',clear:'Quitar filtros',lotSec:(n,p)=>`+ Pedir toda la sección · ${n} cartas · ${p}`,lotTeam:(n,p)=>`+ Pedir todas · ${n} cartas · ${p}`,added:n=>`${n} cartas añadidas al pedido`,ver:'✓ Verificado',sold:'VENDIDA',subtotal:'Subtotal',discount:p=>`Descuento ${p}%`,total:'Total',hint:n=>`Añade ${n} más y ahorra 15%`,hint2:n=>`Añade ${n} más y ahorra 25%`,
+es:{ttl:'ÁLBUM',sub:'NBA · Topps & Panini · Colección',cards:'cartas',card1:'carta',rookies:'rookies',refval:'valor sugerido',filters:'Filtros',clear:'Quitar filtros',lotSec:(n,p)=>`+ Pedir toda la sección · ${n} cartas · ${p}`,lotTeam:(n,p)=>`+ Pedir todas · ${n} cartas · ${p}`,added:n=>`${n} cartas añadidas al pedido`,ver:'✓ Verificado',sold:'VENDIDA',resv:'RESERVADA',resOk:'Reservada por 30 min. Abriendo WhatsApp…',resFail:n=>`Ya no está disponible: ${n}. Revisa tu pedido.`,resRetry:'Otra persona acaba de reservar. Intenta de nuevo.',subtotal:'Subtotal',discount:p=>`Descuento ${p}%`,total:'Total',hint:n=>`Añade ${n} más y ahorra 15%`,hint2:n=>`Añade ${n} más y ahorra 25%`,
 howto:'Toca una carta para verla en grande y <b>darle la vuelta</b>. Marca las que quieras y envía tu pedido por WhatsApp.',
 shareAlb:'Compartir álbum',install:'Instalar app',search:'Buscar jugador o equipo',pd:'Mayor precio',pa:'Menor precio',az:'Nombre A–Z',brandAll:'Todas las marcas',teamAll:'Todos los equipos',
 all:'Todas',joyas:'Joyas',rc:'Rookies',ci:'Chrome Inserts',cp:'Refractors',cr:'Chrome Rookies',cv:'Chrome Estrellas',gn:'Generation Now',nl:'No Limit',dr:'Drivers',rk:'Rookies base',sv:'Estrellas base',tc:'Team Cards',pn:'Panini',rel:'Reliquias',base:'Base Foil',r81:'1981 Topps',snba:'Stars of the NBA',pf:'Poster Factory',rcode:'Rookie Code',au:'Autógrafos',
@@ -326,7 +326,7 @@ lCard:'Carta',lTeam:'Equipo',lCond:'Estado',ungraded:'Sin gradear',lAvail:'Dispo
 inOrder:'✓ En tu pedido',addOrder:'+ Añadir al pedido',only:'Pedir solo esta',shareCard:'Compartir carta',
 yourOrder:'TU PEDIDO',noCards:'Aún no has elegido cartas.',keep:'Seguir viendo',
 ordMsg:'Hola CardsFamily, quiero estas cartas del álbum NBA:',oneMsg:'Hola CardsFamily, me interesa: ',copied:'Enlace copiado',zh:'Toca para cerrar · desliza para mover',shareTxt:'Mira esta carta en el álbum de CardsFamily'},
-en:{ttl:'ALBUM',sub:'NBA · Topps & Panini · Collection',cards:'cards',card1:'card',rookies:'rookies',refval:'suggested value',filters:'Filters',clear:'Clear filters',lotSec:(n,p)=>`+ Order the whole section · ${n} cards · ${p}`,lotTeam:(n,p)=>`+ Order them all · ${n} cards · ${p}`,added:n=>`${n} cards added to your order`,ver:'✓ Verified',sold:'SOLD',subtotal:'Subtotal',discount:p=>`${p}% discount`,total:'Total',hint:n=>`Add ${n} more and save 15%`,hint2:n=>`Add ${n} more and save 25%`,
+en:{ttl:'ALBUM',sub:'NBA · Topps & Panini · Collection',cards:'cards',card1:'card',rookies:'rookies',refval:'suggested value',filters:'Filters',clear:'Clear filters',lotSec:(n,p)=>`+ Order the whole section · ${n} cards · ${p}`,lotTeam:(n,p)=>`+ Order them all · ${n} cards · ${p}`,added:n=>`${n} cards added to your order`,ver:'✓ Verified',sold:'SOLD',resv:'RESERVED',resOk:'Reserved for 30 min. Opening WhatsApp…',resFail:n=>`No longer available: ${n}. Check your order.`,resRetry:'Someone just reserved. Try again.',subtotal:'Subtotal',discount:p=>`${p}% discount`,total:'Total',hint:n=>`Add ${n} more and save 15%`,hint2:n=>`Add ${n} more and save 25%`,
 howto:'Tap a card to see it up close and <b>flip it over</b>. Pick the ones you want and send your order on WhatsApp.',
 shareAlb:'Share album',install:'Install app',search:'Search player or team',pd:'Highest price',pa:'Lowest price',az:'Name A–Z',brandAll:'All brands',teamAll:'All teams',
 all:'All',joyas:'Gems',rc:'Rookies',ci:'Chrome Inserts',cp:'Refractors',cr:'Chrome Rookies',cv:'Chrome Stars',gn:'Generation Now',nl:'No Limit',dr:'Drivers',rk:'Base Rookies',sv:'Base Stars',tc:'Team Cards',pn:'Panini',rel:'Relics',base:'Base Foil',r81:'1981 Topps',snba:'Stars of the NBA',pf:'Poster Factory',rcode:'Rookie Code',au:'Autographs',
@@ -359,17 +359,22 @@ const top=D.filter(c=>!c.vd).sort((a,b)=>b.p-a.p).slice(0,8).map(c=>c.id);
 const isRef=c=>/Refractor|Red White/.test(c.v)||c.k==='Refractor'||c.k==='RWB';
 const match=(c,k)=>k==='all'||(k==='joyas'&&top.includes(c.id))||(k==='rc'&&c.rc)||(k==='cp'&&isRef(c))||(k!=='cp'&&c.cat===k);
 const scope=c=>(!brand||maker(c)===brand)&&(!team||c.t===team);
-const tags=c=>[c.vd?`<span class="tg sold">${tr('sold')}</span>`:'',c.est?'':`<span class="tg ver">${tr('ver')}</span>`,c.rc?'<span class="tg rc">RC</span>':'',isRef(c)?'<span class="tg foil">Refractor</span>':'',(c.k==='RWB'||/Red White/.test(c.v))?'<span class="tg rwb">Red·White·Blue</span>':'',c.q>1&&!c.vd?`<span class="tg qty">${tr('avail')(c.q)}</span>`:''].join('');
+const tags=c=>[c.vd?`<span class="tg sold">${c.rs?tr('resv'):tr('sold')}</span>`:'',c.est?'':`<span class="tg ver">${tr('ver')}</span>`,c.rc?'<span class="tg rc">RC</span>':'',isRef(c)?'<span class="tg foil">Refractor</span>':'',(c.k==='RWB'||/Red White/.test(c.v))?'<span class="tg rwb">Red·White·Blue</span>':'',c.q>1&&!c.vd?`<span class="tg qty">${tr('avail')(c.q)}</span>`:''].join('');
 const av=c=>!c.vd;
 const pct=n=>0;
 const qsum=l=>l.reduce((a,c)=>a+c.q,0);
 const lots=[];
-const total=D.filter(av).reduce((a,c)=>a+c.p*c.q,0),units=D.filter(av).reduce((a,c)=>a+c.q,0);
+D.forEach(c=>{c.q0=c.q;c.vd0=!!c.vd});
+let total=0,units=0;
 for(const [id,n] of Object.entries(ls.get('cf-cart',{}))){const c=D.find(x=>x.id===id);const m=Math.max(0,Math.min(c&&av(c)?c.q:0,Math.floor(+n)||0));if(m)cart.set(id,m)}
+function stats(){
+total=D.filter(av).reduce((a,c)=>a+c.p*c.q,0);units=D.filter(av).reduce((a,c)=>a+c.q,0);
 $('#sCards').textContent=units;
 $('#sRc').textContent=D.filter(av).reduce((a,c)=>a+(c.rc?c.q:0),0);
 $('#sVal').textContent=money(total);
 $('#lotP').textContent=money(LOTP());
+}
+stats();
 
 function selects(){
   $('#sort').innerHTML=['pd','pa','az'].map(k=>`<option value="${k}"${k===sort?' selected':''}>${tr(k)}</option>`).join('');
@@ -438,7 +443,7 @@ function bar(){
 }
 function setQty(id,n){const c=D.find(x=>x.id===id);if(!c||c.vd)return;n=Math.max(0,Math.min(c.q,n));n?cart.set(id,n):cart.delete(id);ls.set('cf-cart',Object.fromEntries(cart));render();bar();if(cur>=0)info()}
 
-function open(id){
+function openCard(id){
   if(history.state?.m!=='v')history.pushState({m:'v'},'');
   if(!list.some(c=>c.id===id)){cat='all';q='';brand='';team='';$('#q').value='';selects();render()}
   cur=list.findIndex(c=>c.id===id);side='f';show();$('#view').classList.add('on');document.body.style.overflow='hidden';
@@ -461,7 +466,7 @@ function info(){
   $('#vinfo').innerHTML=`<div class="kick">${esc(c.set)}</div><h2>${esc(c.n)}</h2><div class="tags">${tags(c)}</div>
   <dl><dt>${tr('lCard')}</dt><dd>${esc(c.v)} · ${esc(no(c))}</dd><dt>${tr('lTeam')}</dt><dd>${esc(c.t)}</dd><dt>${tr('lCond')}</dt><dd>${tr('ungraded')}</dd><dt>${tr('lAvail')}</dt><dd>${c.vd?0:c.q}</dd></dl>
   <div class="vprice"><span class="big-price">${money(c.p)}</span><span class="est">${c.est?tr('estP'):tr('refP')}</span></div>
-  <div class="vact">${c.vd?`<span class="tg sold" style="font-size:14px;padding:8px 14px">${tr('sold')}</span>`:c.q>1?`<div class="step"><button type="button" data-step="-1" aria-label="−">−</button><span>${s}</span><button type="button" data-step="1" aria-label="+">+</button></div>`:`<button class="add${s?' on':''}" type="button" data-add="${c.id}">${s?tr('inOrder'):tr('addOrder')}</button>`}
+  <div class="vact">${c.vd?`<span class="tg sold" style="font-size:14px;padding:8px 14px">${c.rs?tr('resv'):tr('sold')}</span>`:c.q>1?`<div class="step"><button type="button" data-step="-1" aria-label="−">−</button><span>${s}</span><button type="button" data-step="1" aria-label="+">+</button></div>`:`<button class="add${s?' on':''}" type="button" data-add="${c.id}">${s?tr('inOrder'):tr('addOrder')}</button>`}
   ${c.vd?'':`<a class="wa" href="${wa(tr('oneMsg')+lab(c)+' – '+money(c.p))}" target="_blank" rel="noopener">${WAI}${tr('only')}</a>`}
   <button class="share" type="button" id="shareCard">⤴ ${tr('shareCard')}</button></div>`;
 }
@@ -489,10 +494,42 @@ async function share(id){
   try{if(navigator.share){await navigator.share({title,text:c?tr('shareTxt'):title,url:u});return}await navigator.clipboard.writeText(u);toast(tr('copied'))}
   catch(e){if(e&&e.name==='AbortError')return;try{await navigator.clipboard.writeText(u);toast(tr('copied'))}catch{prompt('Link',u)}}
 }
+
+let sig='';
+const CF=window.CF={api:null,units:null,uid:null,
+ set(a){this.api=a},qty:id=>D.find(x=>x.id===id)?.q0||0,name:id=>D.find(x=>x.id===id)?.n||id,
+ apply(units,uid){
+  this.units=units;this.uid=uid;const now=Date.now();
+  for(const c of D){if(c.vd0)continue;let free=0,res=0;
+   for(let k=1;k<=c.q0;k++){const u=units[c.id+'~'+k];
+    if(!u||u.s==='a'||(u.s==='r'&&u.until<=now))free++;else if(u.s==='r')res++}
+   c.q=free;c.vd=free===0;c.rs=free===0&&res>0}
+  const sg=D.map(c=>c.q+(c.rs?'r':'')).join();if(sg===sig)return;sig=sg;
+  for(const [id,n] of [...cart]){const c=D.find(x=>x.id===id);const m=Math.min(n,c?c.q:0);m?cart.set(id,m):cart.delete(id)}
+  ls.set('cf-cart',Object.fromEntries(cart));
+  const vid=cur>=0?list[cur]?.id:null;cur=-1;stats();applyLang();
+  if(vid){const i=list.findIndex(c=>c.id===vid);if(i>=0){cur=i;show()}else hideView()}
+ }};
+setInterval(()=>{if(CF.units)CF.apply(CF.units,CF.uid)},20000);
+async function placeOrder(e,href,L){
+  e.preventDefault();
+  const w=window.open('','_blank');const go=u=>{w?w.location.href=u:location.href=u};
+  try{
+    const r=await CF.api.reserve(L);
+    if(r.ok){L.forEach(i=>cart.delete(i.id));ls.set('cf-cart',Object.fromEntries(cart));render();bar();toast(tr('resOk'));go(href)}
+    else{w&&w.close();toast(r.retry?tr('resRetry'):tr('resFail')(r.names.map(CF.name).join(', ')))}
+  }catch(err){console.warn(err);go(href)}
+}
 addEventListener('popstate',e=>{const s=e.state||{};if($('#fpanel').classList.contains('on')&&s.m!=='f')showF(false);if($('#zm').classList.contains('on')&&s.m!=='z')zoomHide();if(cur>=0&&s.m!=='v'&&s.m!=='z')hideView();if($('#sheet').classList.contains('on')&&s.m!=='s')showSheet(false);const k=s.m==='c'?s.k:(s.m?cat:'all');if(!['v','s','z','f'].includes(s.m)&&k!==cat){cat=k;render()}});
 
 document.addEventListener('click',e=>{
   const t=e.target;
+  const wl=t.closest('a.wa');
+  if(wl&&CF.api){let L=null;
+   if(wl.id==='lotA')L=D.filter(c=>c.q>0).map(c=>({id:c.id,n:c.q}));
+   else if(wl.id==='oWa'||wl.closest('#sheet'))L=items().map(i=>({id:i.c.id,n:i.n}));
+   else if(wl.closest('#vinfo')&&list[cur])L=[{id:list[cur].id,n:1}];
+   if(L&&L.length){placeOrder(e,wl.href,L);return}}
   if(t.closest('#shareCard')){share(list[cur]?.id);return}
   const a=t.closest('[data-add]');if(a){e.stopPropagation();const id=a.dataset.add;setQty(id,cart.get(id)?0:1);return}
   const st=t.closest('[data-step]');if(st){const c=list[cur];setQty(c.id,(cart.get(c.id)||0)+(+st.dataset.step));return}
@@ -500,7 +537,7 @@ document.addEventListener('click',e=>{
   const rm=t.closest('[data-rm]');if(rm){setQty(rm.dataset.rm,0);return}
   if(t.closest('[data-closesheet]')||t.id==='shade'){openSheet(false);return}
   const ch=t.closest('[data-cat]');if(ch){setCat(ch.dataset.cat);$('#main').scrollIntoView({behavior:'smooth'});return}
-  const o=t.closest('[data-open]');if(o){open(o.dataset.open);return}
+  const o=t.closest('[data-open]');if(o){openCard(o.dataset.open);return}
 });
 $('#flip').addEventListener('click',()=>flip());
 $('#sF').addEventListener('click',()=>flip('f'));$('#sB').addEventListener('click',()=>flip('b'));$('#sZ').addEventListener('click',zoomOn);
@@ -526,9 +563,10 @@ addEventListener('appinstalled',()=>{$('#inst').hidden=true});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 applyLang();
 const deep=qs.get('card');
-if(deep&&D.some(c=>c.id===deep)){history.replaceState(null,'',BASEURL);open(deep)}
+if(deep&&D.some(c=>c.id===deep)){history.replaceState(null,'',BASEURL);openCard(deep)}
 
 }
 </script>
+<script type="module" src="live.js"></script>
 </body>
 </html>
