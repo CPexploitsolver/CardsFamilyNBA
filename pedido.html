@@ -438,10 +438,8 @@ function render(){
   if(!list.length){$('#main').innerHTML=`<section class="sec"><div class="empty">${tr('empty')}</div></section>`;return}
   let html='';
   if(cat==='all'&&!qq&&sort==='pd'&&!team){
-    const groups=[['gJ',c=>top.includes(c.id)],['gR',c=>isRef(c)],['gCI',c=>c.cat==='ci'&&!isRef(c)],['gCR',c=>c.cat==='cr'&&!isRef(c)],['gCV',c=>c.cat==='cv'&&!isRef(c)],['gAU',c=>c.cat==='au'],['g81',c=>c.cat==='r81'],['gSN',c=>c.cat==='snba'],['gPF',c=>c.cat==='pf'],['gRC2',c=>c.cat==='rcode'],['gGN',c=>c.cat==='gn'],['gNL',c=>c.cat==='nl'],['gDR',c=>c.cat==='dr'],['gRK',c=>c.cat==='rk'],['gSV',c=>c.cat==='sv'],['gTC',c=>c.cat==='tc'],['gPN',c=>c.cat==='pn'],['gREL',c=>c.cat==='rel'],['gB',c=>c.cat==='base'],...XG];
-    lots.length=0;
-    const ord=[];
-    for(const [g,f] of groups){const l=list.filter(f);if(!l.length)continue;ord.push(...l);const [t,k]=tr(g);html+=`<section class="sec"><div class="kick">${k} · ${qsum(l)} ${qsum(l)>1?tr('cards'):tr('card1')}</div><h2>${t}</h2><div class="bar"></div>${g==='gJ'?'':lotBtn(l,'lotSec')}<div class="grid">${l.map(tile).join('')}</div></section>`}
+    lots.length=0;const ord=[];
+    for(const [sp,t] of [['nba','NBA'],['mlb','MLB'],['f1','FÓRMULA 1']]){const l=list.filter(c=>spOf(c)===sp).sort((x,y)=>x.n.localeCompare(y.n)||y.p-x.p);if(!l.length)continue;ord.push(...l);html+=`<section class="sec"><div class="kick">${qsum(l)} ${qsum(l)>1?tr('cards'):tr('card1')}</div><h2>${t}</h2><div class="bar"></div><div class="grid">${l.map(tile).join('')}</div></section>`}
     list=[...new Set(ord)];
   } else {
     const ttl=cat==='all'?(team||brand||tr('all')):tr(cat);lots.length=0;const nn=qsum(list);
