@@ -77,7 +77,8 @@ h1 span{background:linear-gradient(90deg,var(--gold2),var(--gold),#b98a2e);-webk
 .tx p{margin:0;font-size:12.5px;color:var(--mute)}
 .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
 .tags i{font-style:normal;font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:99px;background:rgba(232,180,90,.13);color:var(--gold2);border:1px solid rgba(232,180,90,.28)}
-.qty{flex:none;align-self:flex-start;font-size:12px;color:var(--mute);font-weight:700}
+.qty{flex:none;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;font-size:12px;color:var(--mute);font-weight:700}
+.qty .pr{order:2;font-size:21px;font-weight:900;color:var(--gold2);letter-spacing:-.01em}
 /* included */
 .inc{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:9px}
 .inc li{display:flex;gap:12px;align-items:center;background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14.5px;opacity:0;transform:translateX(-16px);transition:.5s}
@@ -95,6 +96,9 @@ h1 span{background:linear-gradient(90deg,var(--gold2),var(--gold),#b98a2e);-webk
 .steps span{color:var(--mute);font-size:12.5px}
 /* total */
 .total{margin-top:34px;position:relative;border-radius:26px;padding:26px 22px;background:linear-gradient(135deg,#171106,#0b0d14 60%);border:1px solid rgba(232,180,90,.55);box-shadow:0 0 60px -10px rgba(232,180,90,.35),inset 0 0 40px rgba(232,180,90,.06);overflow:hidden}
+.brk{display:grid;gap:8px;margin:0 0 18px;padding:0 0 16px;border-bottom:1px solid var(--line)}
+.brk div{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
+.brk b{color:var(--ink);font-weight:800}
 .total small{font-size:11px;letter-spacing:.26em;color:var(--gold);font-weight:800}
 .total .amt{display:flex;align-items:baseline;gap:6px;margin-top:6px}
 .total .amt b{font-size:68px;line-height:1;font-weight:900;letter-spacing:-.03em;background:linear-gradient(180deg,var(--gold2),var(--gold) 60%,#b98a2e);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -171,6 +175,7 @@ h1 span{background:linear-gradient(90deg,var(--gold2),var(--gold),#b98a2e);-webk
   </div>
 
   <div class="total" id="tot">
+    <div class="brk"><div><span>7 cartas</span><b>$147</b></div><div><span>Envío, protección y servicio</span><b>$18</b></div></div>
     <small>TOTAL A PAGAR · USD</small>
     <div class="amt"><b id="amt">$0</b><span>7 cartas</span></div>
     <p>Envío, protección y atención incluidos. Sin cargos adicionales.</p>
@@ -200,16 +205,16 @@ h1 span{background:linear-gradient(90deg,var(--gold2),var(--gold),#b98a2e);-webk
 
 <script>
 const C=[
-{id:'n08_5',n:'Dylan Harper',d:'2025-26 Topps Chrome Update · MT-17 · Moment in Time',t:['RC','Refractor']},
-{id:'n08_3',n:'Dylan Harper',d:'2025-26 Topps Chrome Update · #152',t:['RC','Refractor']},
-{id:'f110_0',n:'Arvid Lindblad',d:'2026 Topps Chrome F1 · #12 · Green Checker 49/99',t:['RC','Parallel 49/99']},
-{id:'f109_5',n:'Arvid Lindblad',d:'2026 Topps Chrome F1 · HC-12 · Helmet Collection',t:['RC','Insert']},
-{id:'f104_2',n:'Isack Hadjar',d:'2026 Topps Chrome F1 · HS-6 · Home Straight',t:['Insert']},
-{id:'f104_0',n:'Esteban Ocon',d:'2026 Topps Chrome F1 · HS-16 · Home Straight',t:['Insert']},
-{id:'f103_1',n:'George Russell / Kimi Antonelli',d:'2026 Topps Chrome F1 · #169 · Duo',t:['Duo']}];
+{id:'n08_5',p:46,n:'Dylan Harper',d:'2025-26 Topps Chrome Update · MT-17 · Moment in Time',t:['RC','Refractor']},
+{id:'n08_3',p:45,n:'Dylan Harper',d:'2025-26 Topps Chrome Update · #152',t:['RC','Refractor']},
+{id:'f110_0',p:40,n:'Arvid Lindblad',d:'2026 Topps Chrome F1 · #12 · Green Checker 49/99',t:['RC','Parallel 49/99']},
+{id:'f109_5',p:7,n:'Arvid Lindblad',d:'2026 Topps Chrome F1 · HC-12 · Helmet Collection',t:['RC','Insert']},
+{id:'f104_2',p:3,n:'Isack Hadjar',d:'2026 Topps Chrome F1 · HS-6 · Home Straight',t:['Insert']},
+{id:'f104_0',p:3,n:'Esteban Ocon',d:'2026 Topps Chrome F1 · HS-16 · Home Straight',t:['Insert']},
+{id:'f103_1',p:3,n:'George Russell / Kimi Antonelli',d:'2026 Topps Chrome F1 · #169 · Duo',t:['Duo']}];
 const $=s=>document.querySelector(s);
 const FL='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1b1405" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg>';
-$('#list').innerHTML=C.map((c,i)=>`<button class="item" data-i="${i}" style="transition-delay:${i*60}ms"><div class="th"><img src="factura/${c.id}_f.jpg" alt="${c.n}" loading="lazy"><span class="flipb">${FL}</span></div><div class="tx"><div class="n">CARTA ${String(i+1).padStart(2,'0')}</div><h3>${c.n}</h3><p>${c.d}</p><div class="tags">${c.t.map(x=>`<i>${x}</i>`).join('')}</div></div><span class="qty">×1</span></button>`).join('');
+$('#list').innerHTML=C.map((c,i)=>`<button class="item" data-i="${i}" style="transition-delay:${i*60}ms"><div class="th"><img src="factura/${c.id}_f.jpg" alt="${c.n}" loading="lazy"><span class="flipb">${FL}</span></div><div class="tx"><div class="n">CARTA ${String(i+1).padStart(2,'0')}</div><h3>${c.n}</h3><p>${c.d}</p><div class="tags">${c.t.map(x=>`<i>${x}</i>`).join('')}</div></div><span class="qty"><b class="pr">$${c.p}</b>×1</span></button>`).join('');
 const INC=['Las 7 cartas listadas','Protección triple por carta: funda suave, slim sleeve y hard sleeve','Empaque reforzado','Envío con número de seguimiento','Atención personalizada'];
 $('#inc').innerHTML=INC.map(t=>`<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="rgba(61,220,132,.15)" stroke="#3ddc84" stroke-width="1.4"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#3ddc84" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>${t}</li>`).join('');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
@@ -217,7 +222,7 @@ document.querySelectorAll('.item,.inc li').forEach((el,i)=>{if(el.tagName==='LI'
 // total count-up
 (function(){const el=$('#amt'),T=165;let done=0;new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!done){done=1;const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1300),e=1-Math.pow(1-p,3);el.textContent='$'+Math.round(T*e);if(p<1)requestAnimationFrame(f)})(t0);o.disconnect()}},{threshold:.5}).observe($('#tot'));})();
 // whatsapp
-const msg='Hola Family Cards, confirmo mi orden de compra:\n'+C.map((c,i)=>`${i+1}. ${c.n} — ${c.d.split(' · ').slice(1).join(' · ')}`).join('\n')+'\nTotal: $165 (envío incluido).\nMi dirección de envío es: ';
+const msg='Hola Family Cards, confirmo mi orden de compra:\n'+C.map((c,i)=>`${i+1}. ${c.n} — ${c.d.split(' · ').slice(1).join(' · ')} — $${c.p}`).join('\n')+'\nCartas: $147\nEnvío, protección y servicio: $18\nTotal: $165.\nMi dirección de envío es: ';
 $('#wa').href='https://wa.me/13529993568?text='+encodeURIComponent(msg);
 // viewer
 let cur=0,fl=false;const vw=$('#vw'),c3=$('#c3'),tilt=$('#tilt'),stage=$('#stage');
